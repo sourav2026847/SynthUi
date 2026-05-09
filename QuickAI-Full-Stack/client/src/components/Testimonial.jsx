@@ -1,6 +1,6 @@
-import { assets } from "../assets/assets"
-import testimonial_1 from "../assets/testimonial_1.png"
-import testimonial_2 from "../assets/testimonial_2.png"
+import { assets } from '/src/assets/assets'
+import testimonial_1 from '/src/assets/testimonial_1.png'
+import testimonial_2 from '/src/assets/testimonial_2.png'
 
 const Testimonial = () => {
     const dummyTestimonialData = [
